@@ -1,202 +1,57 @@
-<!DOCTYPE html>
-<!--[if lte IE 8]> <html class="oldie" lang="en"> <![endif]-->
-<!--[if IE 9]> <html class="ie9" lang="en"> <![endif]-->
-<!--[if gt IE 9]><!--> <html lang="en"> <!--<![endif]-->
+<!doctype html>
+<html lang="zh-CN">
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-	<meta name="format-detection" content="telephone=no">
-	<title>分布式数据安全与可信计算课题组 - 研究方向</title>
-	<link rel="stylesheet" href="js/fancybox/jquery.fancybox.css" type="text/css" media="screen" />
-	<link rel="stylesheet" href="css/all.css" />
-	<link rel="stylesheet" href="css/screen.css" />
-	<style>
-		#nav ul {
-			list-style: none;
-			padding: 0;
-			margin: 0;
-			display: flex;
-			gap: 1px;
-			background: #f0f0f0;
-			border-radius: 4px;
-			overflow: hidden;
-		}
-		#nav li a {
-			display: block;
-			padding: 12px 20px;
-			text-decoration: none;
-			color: #333;
-			transition: all 0.3s ease;
-		}
-		#nav li a.active,
-		#nav li a:hover {
-			background: #4a6fa5;
-			color: white;
-		}
-		.menu_trigger {
-			display: none;
-			padding: 12px 20px;
-			background: #4a6fa5;
-			color: white;
-			text-decoration: none;
-			border-radius: 4px;
-			margin: 10px 0;
-		}
-
-		
-		.index-wrapper {
-			max-width: 1200px;
-			margin: 30px auto;
-			padding: 0 20px;
-		}
-		.research-body {
-			background: rgba(255, 255, 255, 0.9);
-			padding: 40px 60px;
-			border-radius: 8px;
-			box-shadow: 0 3px 10px rgba(0,0,0,0.1);
-		}
-		.slogan {
-			color: #333;
-			font-size: 28px;
-			margin-bottom: 30px;
-			padding-bottom: 15px;
-			border-bottom: 2px solid #4a6fa5;
-			display: inline-block;
-			font-family: "楷体", serif;
-		}
-
-		
-		.research-list {
-			padding-left: 20px;
-		}
-		.research-list li {
-			margin-bottom: 30px;
-			line-height: 1.8;
-		}
-		.research-list a {
-			color: #2c5ca9;
-			text-decoration: none;
-			font-size: 18px;
-			font-weight: 500;
-		}
-		.research-list a:hover {
-			text-decoration: underline;
-		}
-		.research-desc {
-			color: #555;
-			margin: 10px 0 0 20px;
-			text-align: justify;
-			line-height: 1.8;
-		}
-
-		
-		@media (max-width: 768px) {
-			html,
-			body {
-				max-width: 100%;
-				overflow-x: hidden;
-			}
-			.logo {
-				box-sizing: border-box;
-				max-width: 100%;
-				padding: 0 12px;
-				font-size: 30px;
-				line-height: 1.35;
-				overflow-wrap: anywhere;
-			}
-			#nav ul {
-				display: none;
-				flex-direction: column;
-			}
-			.menu_trigger {
-				display: block;
-			}
-			.index-wrapper {
-				box-sizing: border-box;
-				display: block;
-				width: auto;
-				max-width: none;
-				margin: 20px 12px;
-				padding: 0;
-			}
-			.research-body {
-				box-sizing: border-box;
-				width: 100%;
-				padding: 20px 15px;
-			}
-			.slogan {
-				font-size: 24px;
-			}
-			.research-list a {
-				font-size: 16px;
-			}
-			.research-list {
-				margin: 0;
-				padding-left: 0;
-			}
-			.research-desc {
-				margin-left: 0;
-				text-align: left;
-				overflow-wrap: anywhere;
-			}
-		}
-	</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>研究方向 · 分布式数据安全与可信计算课题组</title>
+  <link rel="stylesheet" href="css/lab.css">
 </head>
 <body>
-	<div id="wrapper">
-		<div class="wrapper-header">
-			<header id="header">
-				<h1 class="logo">分布式数据安全与可信计算课题组</h1>
-				<a class="menu_trigger" href="#">菜单</a>
-				<nav id="nav">
-					<ul>
-						<li><a href="index.html">主页</a></li>
-						<li><a href="paper_all.html">发表论文</a></li>
-						<li><a class="active" href="research.html">研究方向</a></li>
-						<li><a href="project.html">科研项目</a></li>
-						<li><a href="member.html">团队成员</a></li>
-						<li><a href="news.html">开源代码</a></li>
-						<li><a href="index_en.html">学术活动记录</a></li>
-					</ul>
-				</nav>
-			</header>
-		</div>
-		<div class="index-wrapper">
+  <a class="skip-link" href="#content">跳转到正文</a>
+  <header class="site-header">
+    <div class="site-width header-inner">
+      <a class="site-brand" href="index.html">分布式数据安全与可信计算课题组</a>
+      <nav aria-label="主导航">
+        <ul class="site-nav">
+          <li><a href="index.html">主页</a></li>
+          <li><a href="paper_all.html">发表论文</a></li>
+          <li><a href="research.html" aria-current="page">研究方向</a></li>
+          <li><a href="project.html">科研项目</a></li>
+          <li><a href="member.html">团队成员</a></li>
+          <li><a href="news.html">开源代码</a></li>
+          <li><a href="index_en.html">学术活动记录</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="index-wrapper" id="content">
 			<div class="research-body">
-				<h2 class="slogan">研究方向</h2>
+				<h1 class="slogan">研究方向</h1>
 				<ul class="research-list">
-					<li> 
-						<a>教育大数据</a><br>
+					<li>
+						<h2>教育大数据</h2>
 						<p class="research-desc">面向教育教学与人才培养场景，研究多源教育数据的采集、治理、分析与知识发现方法，探索学习行为建模、个性化推荐和教学质量评价等关键技术，为教育决策与智慧教学提供数据支撑。</p>
 					</li>
-					<li> 
-						<a>可信智能体</a><br>
+					<li>
+						<h2>可信智能体</h2>
 						<p class="research-desc">围绕智能体的安全、可信与协同开展研究，重点关注身份认证、行为验证、信任评估和多智能体协作机制，提升智能体在开放网络环境中的可靠性、可解释性与风险防控能力。</p>
 					</li>
-					<li> 
-						<a>云计算</a><br>
+					<li>
+						<h2>云计算</h2>
 						<p class="research-desc">研究云环境下的数据管理、资源调度与服务计算技术，关注云边端协同、分布式存储、弹性计算和安全可靠运行等问题，支撑大规模数据密集型应用的高效部署与持续服务。</p>
 					</li>
-					<li> 
-						<a>图计算</a><br>
+					<li>
+						<h2>图计算</h2>
 						<p class="research-desc">面向知识图谱、社交网络和复杂关联数据，研究高效图存储、图查询、图匹配与图分析方法，探索大规模动态图数据的分布式处理、可信验证及智能应用。</p>
 					</li>
 				</ul>
-			</div>		
-		</div>
-	</div>
-
-	<script src="js/jquery-1.11.1.min.js"></script>
-	<script src="js/isotope.pkgd.min.js"></script>
-	<script src="js/cells-by-row.js"></script>
-	<script type="text/javascript" src="js/fancybox/jquery.fancybox.pack.js"></script>
-	<script type="text/javascript" src="js/main.js"></script>
-	<script>
-		$('.menu_trigger').click(function(e) {
-			e.preventDefault();
-			$('#nav ul').slideToggle(300);
-		});
-	</script>
+			</div>
+		</main>
+  <footer class="site-footer">
+    <div class="site-width footer-inner">
+      <span>分布式数据安全与可信计算课题组</span>
+      <a href="mailto:gangwang@sau.edu.cn">gangwang@sau.edu.cn</a>
+    </div>
+  </footer>
 </body>
 </html>

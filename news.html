@@ -1,171 +1,32 @@
-<!DOCTYPE html>
-<!--[if lte IE 8]> <html class="oldie" lang="en"> <![endif]-->
-<!--[if IE 9]> <html class="ie9" lang="en"> <![endif]-->
-<!--[if gt IE 9]><!--> <html lang="en"> <!--<![endif]-->
+<!doctype html>
+<html lang="zh-CN">
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-	<meta name="format-detection" content="telephone=no">
-	<title>分布式数据安全与可信计算课题组 - 开源代码</title>
-	<link rel="stylesheet" href="js/fancybox/jquery.fancybox.css" type="text/css" media="screen" />
-	<link rel="stylesheet" href="css/all.css" />
-	<link rel="stylesheet" href="css/screen.css" />
-	<style>
-		#nav ul {
-			list-style: none;
-			padding: 0;
-			margin: 0;
-			display: flex;
-			gap: 1px;
-			background: #f0f0f0;
-			border-radius: 4px;
-			overflow: hidden;
-		}
-		#nav li a {
-			display: block;
-			padding: 12px 20px;
-			text-decoration: none;
-			color: #333;
-			transition: all 0.3s ease;
-		}
-		#nav li a.active,
-		#nav li a:hover {
-			background: #4a6fa5;
-			color: white;
-		}
-		.menu_trigger {
-			display: none;
-			padding: 12px 20px;
-			background: #4a6fa5;
-			color: white;
-			text-decoration: none;
-			border-radius: 4px;
-			margin: 10px 0;
-		}
-		.opensource-wrapper {
-			max-width: 1200px;
-			margin: 30px auto;
-			padding: 0 20px;
-		}
-		.opensource-body {
-			background: rgba(255, 255, 255, 0.9);
-			padding: 40px 60px;
-			border-radius: 8px;
-			box-shadow: 0 3px 10px rgba(0,0,0,0.1);
-		}
-		.slogan {
-			color: #333;
-			font-size: 28px;
-			margin-bottom: 30px;
-			padding-bottom: 15px;
-			border-bottom: 2px solid #4a6fa5;
-			display: inline-block;
-		}
-		.opensource-intro {
-			line-height: 1.8;
-			color: #555;
-			margin: 0 0 28px;
-			text-align: justify;
-			text-justify: inter-ideograph;
-		}
-		.project-grid {
-			display: grid;
-			grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-			gap: 24px;
-		}
-		.project-card {
-			border: 1px solid #e4e8ef;
-			border-radius: 8px;
-			background: #fff;
-			padding: 24px;
-			box-shadow: 0 2px 8px rgba(0,0,0,0.06);
-		}
-		.project-card h3 {
-			margin: 0 0 12px;
-			color: #2c3e50;
-			font-size: 22px;
-			line-height: 1.4;
-		}
-		.project-card p {
-			color: #555;
-			line-height: 1.8;
-			margin: 0 0 18px;
-			text-align: justify;
-			text-justify: inter-ideograph;
-		}
-		.project-tags {
-			display: flex;
-			flex-wrap: wrap;
-			gap: 8px;
-			margin: 0 0 20px;
-			padding: 0;
-			list-style: none;
-		}
-		.project-tags li {
-			color: #4a6fa5;
-			background: #eef3fa;
-			border: 1px solid #d7e2f1;
-			border-radius: 4px;
-			padding: 5px 10px;
-			font-size: 13px;
-		}
-		.project-link {
-			display: inline-block;
-			padding: 10px 16px;
-			background: #4a6fa5;
-			color: #fff;
-			text-decoration: none;
-			border-radius: 4px;
-			font-weight: 600;
-		}
-		.project-link:hover {
-			background: #365982;
-			color: #fff;
-		}
-		@media (max-width: 768px) {
-			#nav ul {
-				display: none;
-				flex-direction: column;
-			}
-			.menu_trigger {
-				display: block;
-			}
-			.opensource-body {
-				padding: 24px 16px;
-			}
-			.slogan {
-				font-size: 24px;
-			}
-			.project-grid {
-				grid-template-columns: 1fr;
-			}
-		}
-	</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>开源代码 · 分布式数据安全与可信计算课题组</title>
+  <link rel="stylesheet" href="css/lab.css">
 </head>
 <body>
-	<div id="wrapper">
-		<div class="wrapper-header">
-			<header id="header">
-				<h1 class="logo">分布式数据安全与可信计算课题组</h1>
-				<a class="menu_trigger" href="#">菜单</a>
-				<nav id="nav">
-					<ul>
-						<li><a href="index.html">主页</a></li>
-						<li><a href="paper_all.html">发表论文</a></li>
-						<li><a href="research.html">研究方向</a></li>
-						<li><a href="project.html">科研项目</a></li>
-						<li><a href="member.html">团队成员</a></li>
-						<li><a class="active" href="news.html">开源代码</a></li>
-						<li><a href="index_en.html">学术活动记录</a></li>
-					</ul>
-				</nav>
-			</header>
-		</div>
-
-		<div class="opensource-wrapper">
+  <a class="skip-link" href="#content">跳转到正文</a>
+  <header class="site-header">
+    <div class="site-width header-inner">
+      <a class="site-brand" href="index.html">分布式数据安全与可信计算课题组</a>
+      <nav aria-label="主导航">
+        <ul class="site-nav">
+          <li><a href="index.html">主页</a></li>
+          <li><a href="paper_all.html">发表论文</a></li>
+          <li><a href="research.html">研究方向</a></li>
+          <li><a href="project.html">科研项目</a></li>
+          <li><a href="member.html">团队成员</a></li>
+          <li><a href="news.html" aria-current="page">开源代码</a></li>
+          <li><a href="index_en.html">学术活动记录</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="opensource-wrapper" id="content">
 			<div class="opensource-body">
-				<h2 class="slogan">开源项目</h2>
+				<h1 class="slogan">开源项目</h1>
 				<p class="opensource-intro">
 					本页面整理团队相关的开源代码与项目实践，便于同学和访问者了解项目功能、技术栈以及代码仓库。相关项目可用于课程实践、毕业设计参考、系统开发训练和后续科研原型验证。
 				</p>
@@ -214,19 +75,12 @@
 					</div>
 				</div>
 			</div>
-		</div>
-	</div>
-
-	<script src="js/jquery-1.11.1.min.js"></script>
-	<script src="js/isotope.pkgd.min.js"></script>
-	<script src="js/cells-by-row.js"></script>
-	<script type="text/javascript" src="js/fancybox/jquery.fancybox.pack.js"></script>
-	<script type="text/javascript" src="js/main.js"></script>
-	<script>
-		$('.menu_trigger').click(function(e) {
-			e.preventDefault();
-			$('#nav ul').slideToggle(300);
-		});
-	</script>
+		</main>
+  <footer class="site-footer">
+    <div class="site-width footer-inner">
+      <span>分布式数据安全与可信计算课题组</span>
+      <a href="mailto:gangwang@sau.edu.cn">gangwang@sau.edu.cn</a>
+    </div>
+  </footer>
 </body>
 </html>
